@@ -1,3 +1,4 @@
+use jenkins official website to know how to install jenkins or shubhammishra.in
 
 #!/bin/bash
 set -xe
